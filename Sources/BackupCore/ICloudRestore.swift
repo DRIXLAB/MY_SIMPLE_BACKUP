@@ -45,6 +45,7 @@ public final class ICloudChainRestore {
         public var partsTotal = 0
         public var filesRestored = 0
         public var bytesRestored: Int64 = 0
+        public init() {}
     }
 
     public struct Outcome: Equatable {
@@ -52,6 +53,7 @@ public final class ICloudChainRestore {
         public var restoredBytes: Int64 = 0
         /// Éléments non restaurés (morceau illisible, fichier absent des archives…).
         public var issues: [SyncIssue] = []
+        public init() {}
     }
 
     /// Éléments d'un dossier de sauvegarde iCloud ayant une chaîne valide, triés par nom.
