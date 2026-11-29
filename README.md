@@ -13,7 +13,7 @@
 Application macOS native (SwiftUI, macOS 13 Ventura ou plus récent) qui sauvegarde de façon
 incrémentale les dossiers Documents, Images, Musique et Vidéos vers un disque externe et, en
 option, vers iCloud Drive dans une archive chiffrée, ainsi que la liste des applications
-installées. Aucune dépendance : ni Python, ni Homebrew, ni rsync.
+installées.
 
 *Imaginé à Nantes par DrixLab - Développé par Claude dans les nuages*
 
@@ -133,8 +133,7 @@ et le modifier selon ces termes. Il est fourni sans aucune garantie.
 
 Native macOS app (SwiftUI, macOS 13 Ventura or later) that incrementally backs up the Documents,
 Pictures, Music and Movies folders to an external disk and, optionally, to iCloud Drive as an
-encrypted archive, along with the list of installed applications. No dependencies: no Python, no
-Homebrew, no rsync.
+encrypted archive, along with the list of installed applications.
 
 *Imagined in Nantes by DrixLab - Developed by Claude in the clouds*
 
