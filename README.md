@@ -40,7 +40,7 @@ installées. Aucune dépendance : ni Python, ni Homebrew, ni rsync.
 
 ### Sauvegarde iCloud
 
-Cochez « Sauvegarder aussi vers iCloud Drive » puis, dans **Réglages…**, choisissez un dossier
+Cochez « Sauvegarder aussi dans iCloud (chiffré) » puis, dans **Réglages…**, choisissez un dossier
 dans iCloud Drive (par exemple « MY SIMPLE BACKUP » à sa racine) et définissez le mot de passe
 des archives. Ensuite, chaque sauvegarde fait d'abord la copie vers le disque externe s'il est
 branché, puis l'envoi vers iCloud.

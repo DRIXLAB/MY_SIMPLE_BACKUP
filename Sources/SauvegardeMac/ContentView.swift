@@ -205,7 +205,7 @@ struct ContentView: View {
         GroupBox(tr("iCloud Drive", "iCloud Drive")) {
             VStack(alignment: .leading, spacing: 2) {
                 HStack {
-                    Toggle(tr("Sauvegarder aussi vers iCloud Drive (archive chiffrée)",
+                    Toggle(tr("Sauvegarder aussi dans iCloud (chiffré)",
                               "Also back up to iCloud Drive (encrypted archive)"),
                            isOn: $controller.iCloudEnabled)
                         .toggleStyle(.checkbox)
