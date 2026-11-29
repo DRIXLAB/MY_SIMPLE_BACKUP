@@ -439,11 +439,15 @@ final class BackupController: ObservableObject {
 
             switch source.kind {
             case .appList:
-                let apps = AppInventory.scan()
-                let file = destination.appendingPathComponent(AppInventory.fileName)
+                // Lecture des bundles et écriture sur le disque : travail bloquant, hors du pool de Swift.
                 do {
-                    try AppInventory.report(apps).write(to: file, atomically: true, encoding: .utf8)
-                    await controller.finishSource(source.id, status: .success, applicationCount: apps.count)
+                    let count = try await onDedicatedThread(qos: .userInitiated) { () throws -> Int in
+                        let apps = AppInventory.scan()
+                        try AppInventory.report(apps).write(to: destination.appendingPathComponent(AppInventory.fileName),
+                                                            atomically: true, encoding: .utf8)
+                        return apps.count
+                    }
+                    await controller.finishSource(source.id, status: .success, applicationCount: count)
                 } catch {
                     await controller.finishSource(source.id, status: .failed, message: error.localizedDescription)
                 }

@@ -209,10 +209,10 @@ final class SyncEngineTests: XCTestCase {
     func testExtendedAttributesAreCopied() throws {
         let file = try write("etiquette.txt", "x")
         let value = Array("valeur".utf8)
-        XCTAssertEqual(setxattr(file.path, "com.cepe.test", value, value.count, 0, 0), 0)
+        XCTAssertEqual(setxattr(file.path, "com.example.test", value, value.count, 0, 0), 0)
         _ = try sync()
         var buffer = [UInt8](repeating: 0, count: 64)
-        let size = getxattr(dst.appendingPathComponent("etiquette.txt").path, "com.cepe.test", &buffer, buffer.count, 0, 0)
+        let size = getxattr(dst.appendingPathComponent("etiquette.txt").path, "com.example.test", &buffer, buffer.count, 0, 0)
         XCTAssertEqual(size, value.count)
         XCTAssertEqual(Array(buffer.prefix(max(size, 0))), value)
     }
