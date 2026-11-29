@@ -22,6 +22,16 @@ struct ICloudSettingsView: View {
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
 
+            Label {
+                Text(tr("La première sauvegarde vers iCloud envoie l'intégralité de chaque dossier : selon le volume et le débit montant de votre connexion, elle peut durer des heures, voire plusieurs jours (300 Go à 10 Mbit/s : environ 3 jours). Le Mac doit rester allumé et connecté pendant ce temps (sa mise en veille est empêchée). Une sauvegarde interrompue reprend l'élément en cours depuis le début : commencez éventuellement par les plus petits dossiers. Les sauvegardes suivantes, qui n'envoient que les changements, sont bien plus rapides.",
+                        "The first backup to iCloud uploads each folder in full: depending on its size and your connection's upload speed, it can take hours or even several days (300 GB at 10 Mbit/s: about 3 days). The Mac must stay on and connected during that time (sleep is prevented). An interrupted backup restarts the current item from the beginning: you may want to start with the smaller folders. Later backups, which only upload changes, are much faster."))
+                    .fixedSize(horizontal: false, vertical: true)
+            } icon: {
+                Image(systemName: "clock.badge.exclamationmark")
+                    .foregroundStyle(.orange)
+            }
+            .font(.callout)
+
             if !ICloudDrive.isAvailable {
                 Label(tr("iCloud Drive n'est pas activé sur ce Mac (Réglages Système › votre nom › iCloud).",
                          "iCloud Drive is not enabled on this Mac (System Settings › your name › iCloud)."),

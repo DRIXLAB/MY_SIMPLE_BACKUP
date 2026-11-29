@@ -53,6 +53,10 @@ branché, puis l'envoi vers iCloud.
 - **Chiffrée** : format Apple Archive (`.aea`), compressé et chiffré en AES-256 avec une clé
   dérivée de votre mot de passe. Les noms de fichiers n'apparaissent pas en clair dans iCloud ;
   seule la liste des applications (`applications.txt`) y est envoyée en clair.
+- **Première sauvegarde longue** : elle envoie tout ; selon le volume et le débit montant, elle
+  peut durer des heures, voire plusieurs jours (300 Go à 10 Mbit/s : environ 3 jours). Le Mac
+  doit rester allumé et connecté ; une sauvegarde interrompue reprend l'élément en cours depuis
+  le début. Les suivantes, qui n'envoient que les changements, sont bien plus rapides.
 - **Sans encombrer le Mac** : l'archive est écrite par morceaux d'environ 1 Go ; chaque morceau
   est libéré du Mac dès qu'iCloud l'a reçu. La sauvegarde n'est notée « Terminée » qu'une fois
   tout envoyé ; sans réseau, le journal indique « En attente d'iCloud ».
@@ -168,6 +172,10 @@ first copies to the external disk if it is connected, then uploads to iCloud.
 - **Encrypted**: Apple Archive format (`.aea`), compressed and encrypted with AES-256 using a key
   derived from your password. File names never appear in clear in iCloud; only the application
   list (`applications.txt`) is uploaded unencrypted.
+- **Long first backup**: it uploads everything; depending on the size and the upload speed, it can
+  take hours or even several days (300 GB at 10 Mbit/s: about 3 days). The Mac must stay on and
+  connected; an interrupted backup restarts the current item from the beginning. Later backups,
+  which only upload changes, are much faster.
 - **Without filling up the Mac**: the archive is written in parts of about 1 GB; each part is
   removed from the Mac as soon as iCloud has received it. The backup is only marked “Completed”
   once everything is uploaded; without a network, the log shows “Waiting for iCloud”.
