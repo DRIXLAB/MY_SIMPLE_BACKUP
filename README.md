@@ -15,8 +15,6 @@ incrémentale les dossiers Documents, Images, Musique et Vidéos vers un disque 
 option, vers iCloud Drive dans une archive chiffrée, ainsi que la liste des applications
 installées.
 
-*Imaginé à Nantes par DrixLab - Développé par Claude dans les nuages*
-
 - **Copie incrémentale** : seuls les fichiers nouveaux ou modifiés (taille ou date) sont copiés ;
   permissions, dates et attributs étendus (étiquettes Finder…) sont conservés. Chaque fichier est
   écrit dans un fichier temporaire puis renommé : une copie interrompue ne laisse jamais de
@@ -127,6 +125,10 @@ et le modifier selon ces termes. Il est fourni sans aucune garantie.
 
 ---
 
+Imaginé à Nantes par DrixLab - Développé par Claude dans les nuages
+
+---
+
 <a id="en"></a>
 
 ## English
@@ -134,8 +136,6 @@ et le modifier selon ces termes. Il est fourni sans aucune garantie.
 Native macOS app (SwiftUI, macOS 13 Ventura or later) that incrementally backs up the Documents,
 Pictures, Music and Movies folders to an external disk and, optionally, to iCloud Drive as an
 encrypted archive, along with the list of installed applications.
-
-*Imagined in Nantes by DrixLab - Developed by Claude in the clouds*
 
 - **Incremental copy**: only new or modified files (size or date) are copied; permissions, dates
   and extended attributes (Finder tags…) are preserved. Each file is written to a temporary file
@@ -239,3 +239,6 @@ Accounts (add an Apple ID), then “Manage Certificates…” › + › Apple De
 This program is free software distributed under the terms of the
 [GNU General Public License, version 3](LICENSE) (GPL-3.0): you can redistribute it and/or modify
 it under these terms. It comes with no warranty.
+
+---
+Imagined in Nantes by DrixLab - Developed by Claude in the clouds
